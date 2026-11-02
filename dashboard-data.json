@@ -1,273 +1,315 @@
 {
-  "generatedAt": "2026-10-09T09:01:57",
-  "dateTag": "09_Oct_2026",
-  "folderUrl": "https://drive.google.com/drive/folders/1Mi_rAxwrke3SQQHxlIyNKk903AoHeMPD",
+  "generatedAt": "2026-11-02T09:30:27",
+  "dateTag": "02_Nov_2026",
+  "folderUrl": "https://drive.google.com/drive/folders/1Y4t7I3wG_CWP9oqSgVLRmHa2g-fEzqT3",
   "aggregation": "Store + SKU ID",
   "totals": {
-    "grossValueAtRisk": 299777327.0,
-    "uniqueSkus": 358,
-    "uniqueSkuBatches": 358,
-    "branches": 36,
-    "rows": 1070
+    "grossValueAtRisk": 205307254.0,
+    "uniqueSkus": 428,
+    "uniqueSkuBatches": 428,
+    "branches": 42,
+    "rows": 1277
   },
   "statusMix": {
-    "Expired (policy)": 2993007.0,
-    "Near ED \u2014 Return window closed": 119784024.0,
-    "Near ED \u2014 Return window open": 177000296.0
+    "Expired (policy)": 11765732.0,
+    "Near ED \u2014 Return window closed": 84714964.0,
+    "Near ED \u2014 Return window open": 108826558.0
   },
   "byStore": [
     {
       "store": "Apotek Inofarma Kayu Manis",
-      "uniqueSkus": 63,
-      "uniqueSkuBatches": 63,
-      "value": 32245540.0,
-      "rows": 63
+      "uniqueSkus": 65,
+      "uniqueSkuBatches": 65,
+      "value": 18892674.0,
+      "rows": 65
     },
     {
-      "store": "Apotek Inofarma Fajar Baru",
-      "uniqueSkus": 37,
-      "uniqueSkuBatches": 37,
-      "value": 18814364.0,
-      "rows": 37
-    },
-    {
-      "store": "Apotek Inofarma Bukit Duri",
-      "uniqueSkus": 40,
-      "uniqueSkuBatches": 40,
-      "value": 18191895.0,
-      "rows": 40
-    },
-    {
-      "store": "Apotek Inofarma Pabuaran",
+      "store": "Apotek Inofarma Pisangan Lama",
       "uniqueSkus": 88,
       "uniqueSkuBatches": 88,
-      "value": 15622884.0,
+      "value": 17754129.0,
       "rows": 88
     },
     {
-      "store": "Apotek Inofarma Kerja Bakti",
-      "uniqueSkus": 36,
-      "uniqueSkuBatches": 36,
-      "value": 15203526.0,
-      "rows": 36
+      "store": "Apotek Inofarma Warakas",
+      "uniqueSkus": 62,
+      "uniqueSkuBatches": 62,
+      "value": 11076073.0,
+      "rows": 62
     },
     {
-      "store": "Apotek Inofarma Jembatan Besi",
-      "uniqueSkus": 63,
-      "uniqueSkuBatches": 63,
-      "value": 14947278.0,
-      "rows": 63
+      "store": "Apotek Inofarma Pabuaran",
+      "uniqueSkus": 75,
+      "uniqueSkuBatches": 75,
+      "value": 10745301.0,
+      "rows": 75
     },
     {
       "store": "Apotek Inofarma Koja",
-      "uniqueSkus": 54,
-      "uniqueSkuBatches": 54,
-      "value": 14154784.0,
-      "rows": 54
+      "uniqueSkus": 47,
+      "uniqueSkuBatches": 47,
+      "value": 10154160.0,
+      "rows": 47
     },
     {
-      "store": "Apotek Inofarma Keamanan",
-      "uniqueSkus": 23,
-      "uniqueSkuBatches": 23,
-      "value": 12815024.0,
-      "rows": 23
-    },
-    {
-      "store": "Apotek Inofarma Warakas",
-      "uniqueSkus": 67,
-      "uniqueSkuBatches": 67,
-      "value": 12288556.0,
-      "rows": 67
+      "store": "Apotek Inofarma Jembatan Besi",
+      "uniqueSkus": 52,
+      "uniqueSkuBatches": 52,
+      "value": 8845561.0,
+      "rows": 52
     },
     {
       "store": "Apotek Inofarma Tanah Pasir",
       "uniqueSkus": 50,
       "uniqueSkuBatches": 50,
-      "value": 12209042.0,
+      "value": 8688393.0,
       "rows": 50
     },
     {
-      "store": "Apotek Inofarma Taruna Jaya",
-      "uniqueSkus": 21,
-      "uniqueSkuBatches": 21,
-      "value": 11532465.0,
-      "rows": 21
+      "store": "Apotek Inofarma Haji Nawi",
+      "uniqueSkus": 59,
+      "uniqueSkuBatches": 59,
+      "value": 8581333.0,
+      "rows": 59
     },
     {
       "store": "Apotek Inofarma Kroncong",
-      "uniqueSkus": 56,
-      "uniqueSkuBatches": 56,
-      "value": 11279790.0,
-      "rows": 56
+      "uniqueSkus": 59,
+      "uniqueSkuBatches": 59,
+      "value": 8566248.0,
+      "rows": 59
     },
     {
-      "store": "Apotek Inofarma Kalibaru",
-      "uniqueSkus": 44,
-      "uniqueSkuBatches": 44,
-      "value": 10574450.0,
-      "rows": 44
-    },
-    {
-      "store": "Apotek Inofarma Ampera",
-      "uniqueSkus": 34,
-      "uniqueSkuBatches": 34,
-      "value": 9351920.0,
-      "rows": 34
-    },
-    {
-      "store": "Apotek Inofarma Karet Raya",
-      "uniqueSkus": 2,
-      "uniqueSkuBatches": 2,
-      "value": 9069195.0,
-      "rows": 2
-    },
-    {
-      "store": "Apotek Inofarma Kebagusan",
-      "uniqueSkus": 34,
-      "uniqueSkuBatches": 34,
-      "value": 8995239.0,
-      "rows": 34
-    },
-    {
-      "store": "Apotek Inofarma Kramat Sentiong",
-      "uniqueSkus": 40,
-      "uniqueSkuBatches": 40,
-      "value": 8765866.0,
-      "rows": 40
-    },
-    {
-      "store": "Apotek Inofarma Jengki",
-      "uniqueSkus": 42,
-      "uniqueSkuBatches": 42,
-      "value": 8357824.0,
-      "rows": 42
-    },
-    {
-      "store": "Apotek Inofarma Haji Nawi",
-      "uniqueSkus": 41,
-      "uniqueSkuBatches": 41,
-      "value": 8246801.0,
-      "rows": 41
-    },
-    {
-      "store": "Apotek Inofarma Kapten Yusuf",
-      "uniqueSkus": 30,
-      "uniqueSkuBatches": 30,
-      "value": 7561498.0,
-      "rows": 30
-    },
-    {
-      "store": "Apotek Inofarma Kalisari",
-      "uniqueSkus": 35,
-      "uniqueSkuBatches": 35,
-      "value": 7318495.0,
-      "rows": 35
-    },
-    {
-      "store": "Apotek Inofarma Duri Kepa",
-      "uniqueSkus": 22,
-      "uniqueSkuBatches": 22,
-      "value": 5110107.0,
-      "rows": 22
+      "store": "Apotek Inofarma Kerja Bakti",
+      "uniqueSkus": 46,
+      "uniqueSkuBatches": 46,
+      "value": 8235809.0,
+      "rows": 46
     },
     {
       "store": "Apotek Inofarma Pulogebang",
-      "uniqueSkus": 21,
-      "uniqueSkuBatches": 21,
-      "value": 4849846.0,
-      "rows": 21
+      "uniqueSkus": 27,
+      "uniqueSkuBatches": 27,
+      "value": 7315501.0,
+      "rows": 27
+    },
+    {
+      "store": "Apotek Inofarma Kalibaru",
+      "uniqueSkus": 35,
+      "uniqueSkuBatches": 35,
+      "value": 7194763.0,
+      "rows": 35
+    },
+    {
+      "store": "Apotek Inofarma Kramat Sentiong",
+      "uniqueSkus": 50,
+      "uniqueSkuBatches": 50,
+      "value": 6895298.0,
+      "rows": 50
     },
     {
       "store": "Apotek Inofarma Syahdan",
-      "uniqueSkus": 23,
-      "uniqueSkuBatches": 23,
-      "value": 4372435.0,
-      "rows": 23
+      "uniqueSkus": 39,
+      "uniqueSkuBatches": 39,
+      "value": 6842362.0,
+      "rows": 39
     },
     {
-      "store": "Apotek Inofarma Darul Fallah",
-      "uniqueSkus": 21,
-      "uniqueSkuBatches": 21,
-      "value": 3264850.0,
-      "rows": 21
+      "store": "Apotek Inofarma Kalisari",
+      "uniqueSkus": 40,
+      "uniqueSkuBatches": 40,
+      "value": 5815623.0,
+      "rows": 40
     },
     {
-      "store": "Apotek Inofarma Mekarsari",
-      "uniqueSkus": 9,
-      "uniqueSkuBatches": 9,
-      "value": 2577328.0,
-      "rows": 9
+      "store": "Apotek Inofarma Bukit Duri",
+      "uniqueSkus": 33,
+      "uniqueSkuBatches": 33,
+      "value": 5773991.0,
+      "rows": 33
+    },
+    {
+      "store": "Apotek Inofarma Taruna Jaya",
+      "uniqueSkus": 28,
+      "uniqueSkuBatches": 28,
+      "value": 5383181.0,
+      "rows": 28
+    },
+    {
+      "store": "Apotek Inofarma Kapten Yusuf",
+      "uniqueSkus": 29,
+      "uniqueSkuBatches": 29,
+      "value": 4861939.0,
+      "rows": 29
+    },
+    {
+      "store": "Apotek Inofarma Fajar Baru",
+      "uniqueSkus": 26,
+      "uniqueSkuBatches": 26,
+      "value": 4784134.0,
+      "rows": 26
+    },
+    {
+      "store": "Apotek Inofarma Jengki",
+      "uniqueSkus": 43,
+      "uniqueSkuBatches": 43,
+      "value": 4764817.0,
+      "rows": 43
+    },
+    {
+      "store": "Apotek Inofarma Keamanan",
+      "uniqueSkus": 31,
+      "uniqueSkuBatches": 31,
+      "value": 4537875.0,
+      "rows": 31
+    },
+    {
+      "store": "Apotek Inofarma Kebagusan",
+      "uniqueSkus": 30,
+      "uniqueSkuBatches": 30,
+      "value": 4331464.0,
+      "rows": 30
+    },
+    {
+      "store": "Apotek Inofarma Ampera",
+      "uniqueSkus": 39,
+      "uniqueSkuBatches": 39,
+      "value": 3816136.0,
+      "rows": 39
+    },
+    {
+      "store": "Apotek Inofarma Duri Kepa",
+      "uniqueSkus": 19,
+      "uniqueSkuBatches": 19,
+      "value": 3226445.0,
+      "rows": 19
     },
     {
       "store": "Apotek Inofarma Otista",
-      "uniqueSkus": 14,
-      "uniqueSkuBatches": 14,
-      "value": 2298941.0,
-      "rows": 14
+      "uniqueSkus": 25,
+      "uniqueSkuBatches": 25,
+      "value": 2636948.0,
+      "rows": 25
+    },
+    {
+      "store": "Apotek Inofarma Darul Fallah",
+      "uniqueSkus": 23,
+      "uniqueSkuBatches": 23,
+      "value": 2471964.0,
+      "rows": 23
     },
     {
       "store": "Apotek Inofarma Parakan",
-      "uniqueSkus": 16,
-      "uniqueSkuBatches": 16,
-      "value": 2288048.0,
-      "rows": 16
+      "uniqueSkus": 25,
+      "uniqueSkuBatches": 25,
+      "value": 2413029.0,
+      "rows": 25
+    },
+    {
+      "store": "Apotek Inofarma Mekarsari",
+      "uniqueSkus": 17,
+      "uniqueSkuBatches": 17,
+      "value": 2227637.0,
+      "rows": 17
+    },
+    {
+      "store": "Apotek Inofarma Lubang Buaya",
+      "uniqueSkus": 9,
+      "uniqueSkuBatches": 9,
+      "value": 2006057.0,
+      "rows": 9
+    },
+    {
+      "store": "Apotek Inofarma Pisangan Baru",
+      "uniqueSkus": 14,
+      "uniqueSkuBatches": 14,
+      "value": 1102550.0,
+      "rows": 14
+    },
+    {
+      "store": "Apotek Inofarma Gandul",
+      "uniqueSkus": 15,
+      "uniqueSkuBatches": 15,
+      "value": 859336.0,
+      "rows": 15
     },
     {
       "store": "Apotek Inofarma Komarudin",
-      "uniqueSkus": 8,
-      "uniqueSkuBatches": 8,
-      "value": 1794187.0,
-      "rows": 8
+      "uniqueSkus": 12,
+      "uniqueSkuBatches": 12,
+      "value": 751623.0,
+      "rows": 12
+    },
+    {
+      "store": "Apotek Inofarma Cawang",
+      "uniqueSkus": 7,
+      "uniqueSkuBatches": 7,
+      "value": 734481.0,
+      "rows": 7
     },
     {
       "store": "Apotek Inofarma Harapan Baru",
-      "uniqueSkus": 9,
-      "uniqueSkuBatches": 9,
-      "value": 1349374.0,
-      "rows": 9
+      "uniqueSkus": 11,
+      "uniqueSkuBatches": 11,
+      "value": 523969.0,
+      "rows": 11
+    },
+    {
+      "store": "Apotek Inofarma Griya Wartawan",
+      "uniqueSkus": 7,
+      "uniqueSkuBatches": 7,
+      "value": 468165.0,
+      "rows": 7
+    },
+    {
+      "store": "Apotek Inofarma Raya PKP",
+      "uniqueSkus": 5,
+      "uniqueSkuBatches": 5,
+      "value": 441042.0,
+      "rows": 5
+    },
+    {
+      "store": "Apotek Inofarma Syahdan - Online",
+      "uniqueSkus": 4,
+      "uniqueSkuBatches": 4,
+      "value": 435132.0,
+      "rows": 4
+    },
+    {
+      "store": "Apotek Inofarma Kapuk Pulo",
+      "uniqueSkus": 7,
+      "uniqueSkuBatches": 7,
+      "value": 372102.0,
+      "rows": 7
+    },
+    {
+      "store": "Apotek Inofarma Tanah Merdeka",
+      "uniqueSkus": 6,
+      "uniqueSkuBatches": 6,
+      "value": 325361.0,
+      "rows": 6
     },
     {
       "store": "Apotek Inofarma Hambali",
       "uniqueSkus": 11,
       "uniqueSkuBatches": 11,
-      "value": 1229858.0,
+      "value": 283452.0,
       "rows": 11
     },
     {
-      "store": "Apotek Inofarma Mas Mansyur",
-      "uniqueSkus": 2,
-      "uniqueSkuBatches": 2,
-      "value": 1191396.0,
-      "rows": 2
-    },
-    {
-      "store": "Apotek Inofarma Gandul",
-      "uniqueSkus": 7,
-      "uniqueSkuBatches": 7,
-      "value": 1171258.0,
-      "rows": 7
-    },
-    {
-      "store": "Apotek Inofarma Johar Baru",
+      "store": "Apotek Inofarma Pejagalan",
       "uniqueSkus": 4,
       "uniqueSkuBatches": 4,
-      "value": 487656.0,
+      "value": 101958.0,
       "rows": 4
     },
     {
-      "store": "Apotek Inofarma Cawang",
-      "uniqueSkus": 2,
-      "uniqueSkuBatches": 2,
-      "value": 236399.0,
-      "rows": 2
-    },
-    {
-      "store": "Apotek Inofarma Cilincing",
-      "uniqueSkus": 1,
-      "uniqueSkuBatches": 1,
-      "value": 9208.0,
-      "rows": 1
+      "store": "Apotek Inofarma Patriot",
+      "uniqueSkus": 3,
+      "uniqueSkuBatches": 3,
+      "value": 69238.0,
+      "rows": 3
     }
   ],
-  "phase": 12
+  "phase": 11
 }
